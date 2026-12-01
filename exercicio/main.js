@@ -29,7 +29,7 @@ console.log(numeros.length)
 // PARTE 2
 
 // 1.
-let nmrPares = numeros.filter(numero => numero % 2 == 0)
+let nmrPares = numeros.filter(numero => numero % 2 === 0)
 console.log(nmrPares)
 
 // 2.
