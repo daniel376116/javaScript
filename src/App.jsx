@@ -1,8 +1,11 @@
+//import './components/Pokelist/Pokelist.css'
 //import './styles/globals.css'
-/*import { useState } from 'react'
-import CadastroNomes from './components/CadastroNomes/CadastroNomes.jsx'*/
+import { useState } from 'react'
+//import CadastroNomes from './components/CadastroNomes/CadastroNomes.jsx'
 //import CadastroObjetos from './components/CadastroObjetos/CadastroObjetos.jsx'
-import ListaUsuarios from "./components/ListaUsuarios/ListaUsuarios"
+//import ListaUsuarios from "./components/ListaUsuarios/ListaUsuarios"
+//import PokeList from './components/Pokelist/Pokelist';
+import CadastroLivros from './components/CadastroLivros/CadastroLivros';
 
 function App() {
   /*const [quantidade, setQuantidade] = useState(0)
@@ -39,12 +42,10 @@ function App() {
     </>*/
 
     <>
-    <ListaUsuarios /> 
+    <CadastroLivros/> 
     </>
 
   )
 }
 
-export default App
-
-
+export default App;

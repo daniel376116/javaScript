@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-export default function ListaUsuarios() {
+    function ListaUsuarios() {
     const [usuarios, setUsuarios] = useState([]);
 
     async function buscarUsuarios() {
@@ -24,3 +24,5 @@ export default function ListaUsuarios() {
         </div>
     );
 }
+
+export default ListaUsuarios;
